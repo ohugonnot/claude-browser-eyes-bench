@@ -16,5 +16,6 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Dependabot names this image "playwright", without the registry.
     ignore:
-      - dependency-name: "mcr.microsoft.com/playwright"
+      - dependency-name: "playwright"
